@@ -37,7 +37,7 @@
   },
   "overrides": {
     "@firebase/firestore": { "@grpc/grpc-js": "1.14.7" },
-    "@typescript-eslint/typescript-estree": { "minimatch": "11.0.4" }
+    "@typescript-eslint/typescript-estree": { "minimatch": "11.0.12" }
   },
   "type": "module"
 }
